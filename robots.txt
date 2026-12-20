@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://xn--z69a93zy0ho6i.kr/sitemap.xml
