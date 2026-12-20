@@ -352,7 +352,7 @@ svg { fill: currentColor; width: 1em; height: 1em; }
 .foot a { border-bottom: 1px solid var(--line-l); }
 .foot-info { margin: 0; display: grid; gap: 6px; color: var(--salt); font-size: 15px; }
 .foot-info div { display: flex; gap: 14px; }
-.foot-info dt { width: 3em; opacity: .55; }
+.foot-info dt { width: 3.6em; flex: none; opacity: .55; }
 .foot-info dd { margin: 0; }
 .foot-info em { font-style: normal; opacity: .6; font-size: 13px; }
 .copy { flex-basis: 100%; padding-top: 18px; border-top: 1px solid var(--line-l); }
