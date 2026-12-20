@@ -369,7 +369,7 @@ svg { fill: currentColor; width: 1em; height: 1em; }
 }
 .callbar svg { font-size: 18px; }
 .callbar.show { transform: none; }
-@media (max-width: 860px) { .callbar { display: flex; } body { padding-bottom: 0; } }
+@media (max-width: 860px) { .callbar { display: flex; } body { padding-bottom: 0; } .site-footer { padding-bottom: calc(110px + env(safe-area-inset-bottom)); } }
 
 /* Reveal */
 .reveal { opacity: 0; transform: translateY(22px); transition: opacity .9s var(--ease), transform .9s var(--ease); transition-delay: var(--d, 0s); }
