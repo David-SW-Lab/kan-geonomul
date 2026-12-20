@@ -382,3 +382,8 @@ svg { fill: currentColor; width: 1em; height: 1em; }
   .reveal { opacity: 1; transform: none; transition: none; }
   .panel.show * { animation: none !important; }
 }
+
+/* 왜 온라인 결제가 없나요? */
+.faq { max-width: 720px; margin: 0 auto 28px; padding: 22px 26px; border-left: 3px solid var(--kelp); background: rgba(255,255,255,.55); border-radius: 0 var(--r) var(--r) 0; }
+.faq h3 { font-size: 17px; margin: 0 0 8px; }
+.faq p { margin: 0; color: #3a4650; font-size: 15.5px; line-height: 1.8; }
