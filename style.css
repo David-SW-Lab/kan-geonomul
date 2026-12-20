@@ -215,6 +215,8 @@ svg { fill: currentColor; width: 1em; height: 1em; }
 .about-copy .note { margin-top: 18px; padding-left: 14px; border-left: 2px solid var(--kelp); font-size: 15px; color: var(--muted); }
 .about-photo { position: relative; }
 .about-photo img { width: 100%; aspect-ratio: 4 / 4.4; object-fit: cover; border-radius: var(--r); }
+.about-photo img.sub { position: absolute; left: -6%; bottom: 44px; width: 38%; aspect-ratio: 1; border: 5px solid var(--paper); box-shadow: 0 10px 30px rgba(0,0,0,.18); }
+@media (max-width: 899px) { .about-photo img.sub { left: 4%; width: 34%; } }
 .about-photo figcaption { margin-top: 12px; font-size: 13px; color: var(--muted); }
 
 /* Collection */
